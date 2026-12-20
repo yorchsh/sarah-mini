@@ -33,7 +33,7 @@ jobs:
   publish:
     name: Construir y publicar imagen
     needs: check
-    if: github.event_name == 'push' && github.ref == 'ref/heads/main'
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
 
     permissions:
