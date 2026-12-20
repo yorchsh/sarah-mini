@@ -40,7 +40,7 @@ jobs:
       contents: read
       packages: write
 
-      steps:
+    steps:
       - name: Descargar el código
         uses: actions/checkout@v4
 
